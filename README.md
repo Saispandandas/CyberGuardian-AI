@@ -85,5 +85,5 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Saispandan Das**
-**Vaishnobi Mishra**
+-**Saispandan Das**
+-**Vaishnobi Mishra**
